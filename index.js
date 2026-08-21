@@ -80,7 +80,7 @@ export default function slugify(string, options) {
 
 	options = {
 		separator: '-',
-		lowercase: true,
+		lowercase: false,
 		decamelize: true,
 		customReplacements: [],
 		preserveLeadingUnderscore: false,
