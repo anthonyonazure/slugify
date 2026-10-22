@@ -309,6 +309,10 @@ slugify('foo bar');
 //=> 'foo-bar'
 ```
 
+## Working with agents
+
+Changes from coding agents arrive through Switchyard, each in its own task. Switchyard tests every change together with main and with the other agents' work before it goes in. A change that breaks the tests waits with the reason instead of landing.
+
 ## Related
 
 - [slugify-cli](https://github.com/sindresorhus/slugify-cli) - CLI for this module
